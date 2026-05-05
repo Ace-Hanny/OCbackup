@@ -1,0 +1,20 @@
+[
+  {"name": "飞书授权状态检查", "id": "43a475e4-0c00-4c80-a391-7830d989361a", "schedule": "每6小时", "enabled": true},
+  {"name": "饮食询问-晚餐", "id": "fe07d038-3115-450a-9f10-91e956947397", "schedule": "每天20:00", "enabled": true},
+  {"name": "晚间复盘", "id": "7cac3c90-7ae0-4c3b-beb4-165bcf70f5b7", "schedule": "每天21:00", "enabled": true},
+  {"name": "每日饮食建议", "id": "97631c79-e337-4ea9-96a8-10bbfa9bdc23", "schedule": "每天21:30", "enabled": true},
+  {"name": "执行复盘", "id": "ae9999d4-01c6-4898-a10f-d7b408767513", "schedule": "每天22:00", "enabled": true},
+  {"name": "每日进化日记", "id": "343d0d31-d9bb-455a-9fb7-f3c31af24513", "schedule": "每天23:00", "enabled": true},
+  {"name": "每日记忆整理", "id": "41ef11f2-df7a-4fa7-8b8a-2b4ff6e12661", "schedule": "每天23:30", "enabled": true},
+  {"name": "每周记忆归档", "id": "4da45d48-b3ba-45ec-92fd-14bb0a12de44", "schedule": "每天23:30", "enabled": true},
+  {"name": "知识索引同步", "id": "3f505a75-2675-475a-b670-e5cd918e6499", "schedule": "每天02:00", "enabled": true},
+  {"name": "AI Builders Digest", "id": "d0498265-d7c9-4961-86f4-0f2f722383bc", "schedule": "每天06:00", "enabled": true},
+  {"name": "日计划初稿", "id": "48e56500-d4ee-4da2-bd82-e9e384be196e", "schedule": "每天06:00", "enabled": true},
+  {"name": "早间提醒", "id": "13b40f87-56f1-4989-89e3-af4c087903ca", "schedule": "每天08:00", "enabled": true},
+  {"name": "体重体脂询问", "id": "55f85687-bd73-40ac-901c-c07fa6181e13", "schedule": "每天08:30", "enabled": true},
+  {"name": "饮食询问-早餐", "id": "06517902-5fc8-4032-bf2d-3d487e2ed00c", "schedule": "每天10:00", "enabled": true},
+  {"name": "饮食询问-午餐", "id": "a34217fb-9fee-499d-850a-f1c5a5ce5167", "schedule": "每天13:00", "enabled": true},
+  {"name": "周偏差分析", "id": "8d34658e-741f-49fd-8806-a67a86b327db", "schedule": "周日19:00", "enabled": true},
+  {"name": "周计划生成", "id": "69d31df2-1822-4ed0-a2dc-0ae3b72e1186", "schedule": "周日20:00", "enabled": true},
+  {"name": "月度计划生成", "id": "83a58c09-8376-4d6f-a0d4-e0eb687efe10", "schedule": "每月28日20:00", "enabled": true}
+]
