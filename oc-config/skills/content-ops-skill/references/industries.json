@@ -1,0 +1,101 @@
+{
+  "industries": [
+    {
+      "id": "ai_consulting",
+      "name": "AI咨询/技术服务",
+      "keywords": ["AI", "人工智能", "大模型", "GPT", "Claude", "AI应用", "AI落地"],
+      "goalMatch": {
+        "变现赚钱": 0.8,
+        "建立品牌": 0.6,
+        "引流获客": 0.9,
+        "知识沉淀": 0.5
+      },
+      "contentTypes": ["案例拆解", "方法论", "技术教程", "行业分析", "工具推荐"],
+      "targetAudience": ["CTO", "技术决策者", "产品经理", "创业者"],
+      "publishTimeRecommendation": ["周二 20:00", "周五 20:00"],
+      "conversionPaths": [
+        "文章底部放个人微信二维码",
+        "公众号菜单设置咨询入口",
+        "评论区引导添加微信"
+      ]
+    },
+    {
+      "id": "tech_startup",
+      "name": "科技创业",
+      "keywords": ["创业", "startup", "融资", "商业模式", "产品", "增长"],
+      "goalMatch": {
+        "变现赚钱": 0.6,
+        "建立品牌": 0.8,
+        "引流获客": 0.7,
+        "知识沉淀": 0.4
+      },
+      "contentTypes": ["创业故事", "融资经验", "产品思考", "团队管理", "行业洞察"],
+      "targetAudience": ["创业者", "投资人", "产品经理"],
+      "publishTimeRecommendation": ["周三 21:00", "周六 10:00"],
+      "conversionPaths": [
+        "文章底部放个人微信二维码",
+        "公众号菜单设置合作入口"
+      ]
+    },
+    {
+      "id": "knowledge_paid",
+      "name": "知识付费",
+      "keywords": ["知识付费", "课程", "培训", "教育", "学习", "成长"],
+      "goalMatch": {
+        "变现赚钱": 0.9,
+        "建立品牌": 0.7,
+        "引流获客": 0.8,
+        "知识沉淀": 0.6
+      },
+      "contentTypes": ["课程预告", "学习心得", "方法论", "案例分析", "学员反馈"],
+      "targetAudience": ["学习者", "职场人士", "学生"],
+      "publishTimeRecommendation": ["周一 20:00", "周四 20:00"],
+      "conversionPaths": [
+        "文章底部放课程链接",
+        "公众号菜单设置课程入口",
+        "评论区引导添加助教微信"
+      ]
+    },
+    {
+      "id": "finance_investment",
+      "name": "金融投资",
+      "keywords": ["投资", "理财", "股票", "基金", "财经", "金融"],
+      "goalMatch": {
+        "变现赚钱": 0.7,
+        "建立品牌": 0.8,
+        "引流获客": 0.6,
+        "知识沉淀": 0.5
+      },
+      "contentTypes": ["市场分析", "投资策略", "理财知识", "案例分析", "风险提示"],
+      "targetAudience": ["投资者", "理财人群", "金融从业者"],
+      "publishTimeRecommendation": ["工作日 18:00", "周日 20:00"],
+      "conversionPaths": [
+        "公众号菜单设置咨询入口",
+        "文章底部放社群二维码"
+      ]
+    },
+    {
+      "id": "lifestyle",
+      "name": "生活方式",
+      "keywords": ["生活", "美食", "旅行", "健身", "穿搭", "家居"],
+      "goalMatch": {
+        "变现赚钱": 0.6,
+        "建立品牌": 0.7,
+        "引流获客": 0.5,
+        "知识沉淀": 0.3
+      },
+      "contentTypes": ["生活记录", "好物推荐", "经验分享", "攻略指南", "心得感悟"],
+      "targetAudience": ["年轻女性", "生活爱好者", "品质追求者"],
+      "publishTimeRecommendation": ["周末 10:00", "工作日 21:00"],
+      "conversionPaths": [
+        "文章底部放个人微信二维码",
+        "评论区互动引导"
+      ]
+    }
+  ],
+  "matchRules": {
+    "minKeywordMatch": 1,
+    "goalWeight": 0.4,
+    "keywordWeight": 0.6
+  }
+}

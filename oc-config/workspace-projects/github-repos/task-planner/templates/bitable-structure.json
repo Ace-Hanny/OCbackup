@@ -1,0 +1,211 @@
+{
+  "name": "任务规划系统",
+  "tables": [
+    {
+      "name": "📆 月度任务",
+      "fields": [
+        {
+          "field_name": "任务标题",
+          "type": 1,
+          "is_primary": true
+        },
+        {
+          "field_name": "关联月度文档",
+          "type": 15
+        },
+        {
+          "field_name": "优先级",
+          "type": 3,
+          "property": {
+            "options": [
+              { "name": "🔴高" },
+              { "name": "🟡中" },
+              { "name": "🟢低" }
+            ]
+          }
+        },
+        {
+          "field_name": "状态",
+          "type": 3,
+          "property": {
+            "options": [
+              { "name": "待处理" },
+              { "name": "进行中" },
+              { "name": "已完成" }
+            ]
+          }
+        },
+        {
+          "field_name": "进度",
+          "type": 2,
+          "property": {
+            "formatter": "0.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "📊 周计划",
+      "fields": [
+        {
+          "field_name": "周次标题",
+          "type": 1,
+          "is_primary": true
+        },
+        {
+          "field_name": "周目标",
+          "type": 1
+        },
+        {
+          "field_name": "任务列表",
+          "type": 1
+        },
+        {
+          "field_name": "完成率",
+          "type": 2,
+          "property": {
+            "formatter": "0.0"
+          }
+        },
+        {
+          "field_name": "关联月度任务",
+          "type": 1
+        },
+        {
+          "field_name": "预计耗时",
+          "type": 2,
+          "property": {
+            "formatter": "0.0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "📋 日计划",
+      "fields": [
+        {
+          "field_name": "计划日期",
+          "type": 1,
+          "is_primary": true
+        },
+        {
+          "field_name": "时间块",
+          "type": 1
+        },
+        {
+          "field_name": "任务安排",
+          "type": 1
+        },
+        {
+          "field_name": "来源",
+          "type": 3,
+          "property": {
+            "options": [
+              { "name": "周计划" },
+              { "name": "临时" },
+              { "name": "行程" },
+              { "name": "飞书任务" },
+              { "name": "番茄时钟" },
+              { "name": "手动添加" },
+              { "name": "临时任务" },
+              { "name": "每日习惯" }
+            ]
+          }
+        },
+        {
+          "field_name": "状态",
+          "type": 3,
+          "property": {
+            "options": [
+              { "name": "计划中" },
+              { "name": "待执行" },
+              { "name": "执行中" },
+              { "name": "已完成" },
+              { "name": "已跳过" }
+            ]
+          }
+        },
+        {
+          "field_name": "预计耗时",
+          "type": 2,
+          "property": {
+            "formatter": "0.0"
+          }
+        },
+        {
+          "field_name": "实际耗时",
+          "type": 2,
+          "property": {
+            "formatter": "0.0"
+          }
+        },
+        {
+          "field_name": "飞书任务ID",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "name": "⏱️ 执行记录",
+      "fields": [
+        {
+          "field_name": "执行日期",
+          "type": 1,
+          "is_primary": true
+        },
+        {
+          "field_name": "时间段",
+          "type": 1
+        },
+        {
+          "field_name": "任务",
+          "type": 1
+        },
+        {
+          "field_name": "番茄钟数",
+          "type": 2,
+          "property": {
+            "formatter": "0.0"
+          }
+        },
+        {
+          "field_name": "实际耗时",
+          "type": 2,
+          "property": {
+            "formatter": "0.0"
+          }
+        },
+        {
+          "field_name": "任务ID",
+          "type": 1
+        }
+      ]
+    },
+    {
+      "name": "📈 偏差分析",
+      "fields": [
+        {
+          "field_name": "分析日期",
+          "type": 1,
+          "is_primary": true
+        },
+        {
+          "field_name": "计划任务",
+          "type": 1
+        },
+        {
+          "field_name": "实际执行",
+          "type": 1
+        },
+        {
+          "field_name": "偏差原因",
+          "type": 1
+        },
+        {
+          "field_name": "优化建议",
+          "type": 1
+        }
+      ]
+    }
+  ]
+}

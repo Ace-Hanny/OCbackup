@@ -1,0 +1,81 @@
+{
+  "name": "content-ops-skill",
+  "version": "1.0.0",
+  "description": "内容运营助手 - 帮助用户从运营目标到策略执行的全流程助手",
+  "bitable": {
+    "name": "内容运营配置",
+    "tables": {
+      "account_config": {
+        "name": "账号配置表",
+        "description": "存储用户的运营目标和关键指标"
+      },
+      "benchmark_accounts": {
+        "name": "对标账号表",
+        "description": "存储对标账号的数据分析"
+      },
+      "strategy_config": {
+        "name": "策略配置表",
+        "description": "存储运营策略配置"
+      }
+    }
+  },
+  "goalTypes": [
+    {
+      "type": "变现赚钱",
+      "metrics": ["收入", "客单价", "付费用户数"],
+      "typicalUsers": ["自由职业者", "咨询师", "知识付费从业者"]
+    },
+    {
+      "type": "建立品牌",
+      "metrics": ["粉丝质量", "行业影响力", "媒体曝光"],
+      "typicalUsers": ["专家", "KOL", "企业高管"]
+    },
+    {
+      "type": "引流获客",
+      "metrics": ["阅读量", "关注率", "咨询率", "成交率"],
+      "typicalUsers": ["企业", "服务商", "B2B从业者"]
+    },
+    {
+      "type": "知识沉淀",
+      "metrics": ["内容复用率", "知识库规模", "检索效率"],
+      "typicalUsers": ["学习者", "研究者", "知识工作者"]
+    }
+  ],
+  "platforms": [
+    {
+      "name": "微信公众号",
+      "contentForm": "长文章",
+      "userPreference": "深度内容、专业观点",
+      "platformTrait": "私域转化强",
+      "publishStrategy": "周二/五 20:00"
+    },
+    {
+      "name": "视频号",
+      "contentForm": "短视频",
+      "userPreference": "轻松、实用、情感",
+      "platformTrait": "社交传播",
+      "publishStrategy": "日更"
+    },
+    {
+      "name": "小红书",
+      "contentForm": "图文",
+      "userPreference": "种草、生活方式、真实体验",
+      "platformTrait": "搜索流量大",
+      "publishStrategy": "每日3篇"
+    },
+    {
+      "name": "抖音",
+      "contentForm": "短视频",
+      "userPreference": "娱乐、干货、情绪",
+      "platformTrait": "算法推荐",
+      "publishStrategy": "日更"
+    },
+    {
+      "name": "B站",
+      "contentForm": "中长视频",
+      "userPreference": "专业、深度、UP主人设",
+      "platformTrait": "社区氛围",
+      "publishStrategy": "周更"
+    }
+  ]
+}

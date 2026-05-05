@@ -1,0 +1,20 @@
+{
+  "updatedAt": "2026-04-10T15:18:43.765Z",
+  "files": [
+    {
+      "path": "design/001-reference.md",
+      "category": "design",
+      "writtenAt": "2026-04-10T14:48:48.616Z"
+    },
+    {
+      "path": "design/002-reference.md",
+      "category": "design",
+      "writtenAt": "2026-04-10T15:03:07.096Z"
+    },
+    {
+      "path": "research/001-reference.md",
+      "category": "research",
+      "writtenAt": "2026-04-10T15:18:43.765Z"
+    }
+  ]
+}

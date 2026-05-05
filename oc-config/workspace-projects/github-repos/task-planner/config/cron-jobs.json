@@ -1,0 +1,9 @@
+{
+  "dailyPlan": {
+    "name": "每日日计划生成",
+    "schedule": "0 8 * * *",
+    "timezone": "Asia/Shanghai",
+    "description": "每天早上8点生成日计划初稿，汇总今日行程、周计划任务、飞书任务等"
+  },
+  "note": "完整的 cron 配置需要在 OpenClaw 中设置，详见 docs/setup.md"
+}

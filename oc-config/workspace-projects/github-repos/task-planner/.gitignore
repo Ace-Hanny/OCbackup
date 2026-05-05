@@ -1,0 +1,38 @@
+# 敏感信息
+secrets/
+*.key
+*.pem
+.env
+.env.*
+
+# 个人配置（不要提交）
+openclaw.local.json
+config.local.json
+
+# 日志
+logs/
+*.log
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# 构建输出
+dist/
+build/

@@ -1,0 +1,15 @@
+{
+  "appId": "app_4jwxb2tk1q80v",
+  "conversationId": "conversation_4jwxd381qnhch",
+  "createdAt": "2026-04-10T22:49:20+08:00",
+  "updatedAt": "2026-04-10T23:13:26+08:00",
+  "features": [
+    "client"
+  ],
+  "stack": "vite-react",
+  "version": "0.1.35",
+  "template": "vite-react",
+  "archType": 2,
+  "appUrl": "https://xcn2jrb4f6m5.aiforce.cloud/app/app_4jwxb2tk1q80v",
+  "finalText": "饮食运动仪表盘已更新并部署成功！\n\n**应用地址：** https://xcn2jrb4f6m5.aiforce.cloud/app/app_4jwxb2tk1q80v\n\n---\n\n**本次修改内容：**\n\n1. **样式优化**\n   - 移除所有组件的黑色边框（`border-0`）\n   - 改用柔和阴影效果（`shadow-md` / `shadow-lg`）\n   - 悬停时阴影增强（`hover:shadow-lg`）\n   - 保持绿色主色调\n\n2. **数据对接**\n   - 今日总摄入：从饮食明细表按日期筛选并求和\n   - 今日运动消耗：从运动明细表按日期筛选求和（取绝对值）\n   - 热量差：总摄入 - 总消耗\n   - 目标进度：当前体重 - 60kg\n   - 近7天趋势和体重变化：从每日汇总表获取\n\n3. **组件卡片**\n   - 今日概览卡片：4列网格布局，无边框阴影设计\n   - 近7天趋势图：柱状+折线组合图\n   - 今日明细列表：标签页切换饮食/运动记录\n   - 体重变化图：带渐变填充的折线图"
+}

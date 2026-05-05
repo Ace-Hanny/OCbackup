@@ -1,0 +1,112 @@
+{
+  "accounts": [
+    {
+      "id": "account_001",
+      "name": "AI落地方法论",
+      "industry": "ai_consulting",
+      "platform": "微信公众号",
+      "fans": 50000,
+      "avgReading": 8000,
+      "contentTypes": {
+        "案例拆解": 0.6,
+        "方法论": 0.3,
+        "其他": 0.1
+      },
+      "publishTime": ["周二 20:00", "周四 20:00"],
+      "conversionPath": "文章→二维码→个人微信",
+      "styleTags": ["专业", "深度", "实操"],
+      "note": "主打AI落地案例，转化路径清晰"
+    },
+    {
+      "id": "account_002",
+      "name": "CTO实战笔记",
+      "industry": "ai_consulting",
+      "platform": "微信公众号",
+      "fans": 20000,
+      "avgReading": 3000,
+      "contentTypes": {
+        "方法论": 0.5,
+        "案例拆解": 0.3,
+        "其他": 0.2
+      },
+      "publishTime": ["周三 21:00", "周五 21:00"],
+      "conversionPath": "文章→公众号菜单→咨询入口",
+      "styleTags": ["技术", "管理", "决策"],
+      "note": "面向CTO群体，方法论为主"
+    },
+    {
+      "id": "account_003",
+      "name": "AI产品观察",
+      "industry": "ai_consulting",
+      "platform": "微信公众号",
+      "fans": 10000,
+      "avgReading": 1500,
+      "contentTypes": {
+        "案例分析": 0.4,
+        "产品思考": 0.4,
+        "其他": 0.2
+      },
+      "publishTime": ["周一 20:00", "周四 20:00"],
+      "conversionPath": "文章→评论区引导",
+      "styleTags": ["产品", "观察", "思考"],
+      "note": "AI产品视角，互动性强"
+    },
+    {
+      "id": "account_004",
+      "name": "创业邦",
+      "industry": "tech_startup",
+      "platform": "微信公众号",
+      "fans": 100000,
+      "avgReading": 20000,
+      "contentTypes": {
+        "创业故事": 0.4,
+        "行业分析": 0.3,
+        "其他": 0.3
+      },
+      "publishTime": ["每日 08:00"],
+      "conversionPath": "文章→公众号菜单→合作入口",
+      "styleTags": ["资讯", "故事", "趋势"],
+      "note": "创业资讯平台，更新频率高"
+    },
+    {
+      "id": "account_005",
+      "name": "知识星球精选",
+      "industry": "knowledge_paid",
+      "platform": "微信公众号",
+      "fans": 80000,
+      "avgReading": 15000,
+      "contentTypes": {
+        "知识分享": 0.5,
+        "案例": 0.3,
+        "其他": 0.2
+      },
+      "publishTime": ["周三 20:00", "周六 20:00"],
+      "conversionPath": "文章→课程链接→付费",
+      "styleTags": ["知识", "社群", "精选"],
+      "note": "知识付费头部账号"
+    },
+    {
+      "id": "account_006",
+      "name": "投资界",
+      "industry": "finance_investment",
+      "platform": "微信公众号",
+      "fans": 150000,
+      "avgReading": 30000,
+      "contentTypes": {
+        "市场分析": 0.4,
+        "投资案例": 0.3,
+        "其他": 0.3
+      },
+      "publishTime": ["工作日 18:00"],
+      "conversionPath": "文章→公众号菜单→社群",
+      "styleTags": ["投资", "财经", "专业"],
+      "note": "投资领域头部媒体"
+    }
+  ],
+  "selectionRules": {
+    "maxRecommendations": 5,
+    "minFans": 5000,
+    "diversityWeight": 0.3,
+    "relevanceWeight": 0.7
+  }
+}

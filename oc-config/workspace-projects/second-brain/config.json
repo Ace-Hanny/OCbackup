@@ -1,0 +1,33 @@
+{
+  "name": "第二大脑",
+  "description": "快速记录想法，自动整理成知识体系",
+  "bitable": {
+    "app_token": "YDAcbV2AhadgVBsAXHPcZKwUnsf",
+    "table_id": "tblzN13r2AhPlOml",
+    "url": "https://my.feishu.cn/base/YDAcbV2AhadgVBsAXHPcZKwUnsf"
+  },
+  "fields": {
+    "title": "标题",
+    "note": "备注",
+    "type": "类型",
+    "tags": "标签",
+    "source": "来源",
+    "priority": "优先级",
+    "status": "状态",
+    "created_time": "创建时间"
+  },
+  "type_options": ["💡想法", "🔥灵感", "📋待办", "📝笔记", "⭐收藏", "🎯目标"],
+  "source_options": ["手动记录", "语音", "网页剪藏", "图片识别"],
+  "priority_options": ["🔴高", "🟡中", "🟢低"],
+  "weekly_report": {
+    "job_id": "11c519d5-ea90-4e4b-b388-58f68bd89f67",
+    "schedule": "0 21 * * 0",
+    "timezone": "Asia/Shanghai",
+    "node_token": "H1Wewblnaiy5QZkEqE9crVNzn28"
+  },
+  "wiki": {
+    "bitable_node_token": "Lsliw8Rteifxsck1XVMcVW9Hnl0",
+    "report_node_token": "H1Wewblnaiy5QZkEqE9crVNzn28",
+    "space_id": "7617028847132740801"
+  }
+}
