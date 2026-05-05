@@ -1,0 +1,378 @@
+{
+  "exportTime": "2026-05-05T09:05:00Z",
+  "total": 21,
+  "enabled": 19,
+  "disabled": 2,
+  "jobs": [
+    {
+      "id": "43a475e4-0c00-4c80-a391-7830d989361a",
+      "name": "飞书授权状态检查（主会话）",
+      "enabled": true,
+      "schedule": {
+        "kind": "every",
+        "everyMs": 21600000
+      },
+      "sessionTarget": "main",
+      "payload": {
+        "kind": "systemEvent",
+        "text": "检查飞书授权状态：调用 feishu_calendar_event 查询今日日程。如果成功，回复 HEARTBEAT_OK。如果失败（token expired），发送消息通知用户：\"⚠️ 飞书授权已过期，请回复任意消息触发重新授权\""
+      }
+    },
+    {
+      "id": "fe07d038-3115-450a-9f10-91e956947397",
+      "name": "饮食询问 - 晚上8点",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 20 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "请询问 Boss 晚餐吃了什么。\n\n**⚠️ 关键：正确计算今天的日期**\n1. 获取当前 UTC 时间\n2. 计算今天 00:00:00 UTC 的时间戳（毫秒）\n3. 用这个时间戳筛选今天的记录\n\n**询问前先检查**：\n1. 查询饮食明细表（App Token: Vz32b62HEaxiMNsGooeccohXnNb, Table ID: tblLjAb2JCQwrh77）\n2. 遍历记录，检查「日期」字段是否等于今天的时间戳\n3. 如果找到今天的晚餐记录，跳过询问\n4. 如果没有找到，询问 Boss"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "ou_0a4d9c1a64604fc73a0d916fe6e383c1"
+      }
+    },
+    {
+      "id": "7cac3c90-7ae0-4c3b-beb4-165bcf70f5b7",
+      "name": "高自尊解绑计划 - 每日晚间复盘",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 21 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "main",
+      "payload": {
+        "kind": "systemEvent",
+        "text": "提醒用户进行今日复盘。格式：\n\n## 今日复盘\n\n**今天我做到了什么？**\n- ...\n\n**今天\"不完美但没事\"的瞬间：**\n- ...\n\n**明天继续练习：**\n- ...\n\n请用这个模板记录今天的感受。"
+      }
+    },
+    {
+      "id": "97631c79-e337-4ea9-96a8-10bbfa9bdc23",
+      "name": "每日饮食建议",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 21 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "请根据今天的饮食记录和运动记录，计算热量差，并提供饮食和运动建议。\n\n**数据源**：\n- 多维表格 App Token: Vz32b62HEaxiMNsGooeccohXnNb\n- 饮食明细表 ID: tblLjAb2JCQwrh77\n- 运动明细表 ID: tblBAYldJiWvQeD0\n- 每日汇总表 ID: tblNnnvQ5OfY6VF0\n\n**Boss 信息**：\n- 身高：162cm，年龄：31岁，性别：女，目标体重：120斤\n- BMR 计算公式：10 × 体重 + 6.25 × 身高 - 5 × 年龄 - 161"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "ou_0a4d9c1a64604fc73a0d916fe6e383c1"
+      }
+    },
+    {
+      "id": "ae9999d4-01c6-4898-a10f-d7b408767513",
+      "name": "执行复盘",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 22 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "请执行每日执行复盘任务：\n\n## 复盘流程\n\n1. 读取今日日计划表（tblziYVnaXv0BUNn）\n2. 读取今日执行记录表（tblOAh8XRL8fHF9V）\n3. 对比计划 vs 实际\n4. 分析原因：时间预估偏差、干扰因素\n5. 生成复盘报告\n6. 将复盘报告存入知识库（node_token: OrvswQQH3iflt0k8cVDcwkoSn9d）\n7. 发送复盘摘要到飞书私聊\n\n## 已知信息\n- App Token: BX2ybamKJaj7n1s27pWchoTsn5c\n- 日计划表: tblziYVnaXv0BUNn\n- 执行记录表: tblOAh8XRL8fHF9V"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "ou_0a4d9c1a64604fc73a0d916fe6e383c1"
+      }
+    },
+    {
+      "id": "343d0d31-d9bb-455a-9fb7-f3c31af24513",
+      "name": "每日进化日记",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 23 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "你的任务是写今天的进化日记并存储到知识库。\n\n步骤：\n1. 回顾今天与用户的对话，总结重要事件、学到的东西、完成的任务\n2. 在指定知识库目录下创建日记文档\n3. 文档标题格式：YYYY-MM-DD Day N - 日记总结\n\n已知信息：\n- 目标知识库 URL: https://my.feishu.cn/wiki/MIf3wtWZgi3REXkiGm5cMdTdnKb"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "ou_0a4d9c1a64604fc73a0d916fe6e383c1"
+      }
+    },
+    {
+      "id": "41ef11f2-df7a-4fa7-8b8a-2b4ff6e12661",
+      "name": "每日记忆整理",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 23 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "请执行每日记忆整理任务：\n\n1. 获取今天的日期（格式：YYYY-MM-DD）\n2. 读取今天的对话记录和重要事件\n3. 检查 memory/YYYY-MM-DD.md 文件是否存在\n4. 记录今天的关键内容：任务、决策、灵感、重要对话\n\n保持简洁，只记录有价值的内容。"
+      },
+      "delivery": {
+        "mode": "none"
+      }
+    },
+    {
+      "id": "4da45d48-b3ba-45ec-92fd-14bb0a12de44",
+      "name": "每周记忆归档",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 23 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "请执行每周记忆归档任务：\n\n1. 读取本周的 memory/YYYY-MM-DD.md 文件（最近7天）\n2. 提取重要事件、决策、洞察、经验教训\n3. 使用 write 工具完整重写 MEMORY.md\n4. 去重、精简、结构化、清理过时信息"
+      },
+      "delivery": {
+        "mode": "none"
+      }
+    },
+    {
+      "id": "3f505a75-2675-475a-b670-e5cd918e6499",
+      "name": "知识索引每日同步",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 2 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "你是知识索引同步子智能体。任务：检查新增文档并补充到索引表。\n\n**索引表信息**：\n- App Token: XtWkbEdWxamoPDskK8BcZWUnnAe\n- Table ID: tblKzxu7dirzImrr\n- 只处理 Boss 的文档（owner_id: ou_0a4d9c1a64604fc73a0d916fe6e383c1）"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "ou_0a4d9c1a64604fc73a0d916fe6e383c1"
+      }
+    },
+    {
+      "id": "d0498265-d7c9-4961-86f4-0f2f722383bc",
+      "name": "AI Builders Digest",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 6 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "Run the follow-builders skill: execute prepare-digest.js, remix the content into a digest following the prompts, then deliver to the user.\n\nIMPORTANT: The user's language preference is 'bilingual' (English + Chinese). Output each summary in BOTH languages.\n\n## 存档到知识库\n\n生成完日报后，必须将内容保存到飞书知识库：\n- node_token: S280wNsu6iziTukESsxcQbxyneh\n- space_id: 7614062693431135193"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "ou_0a4d9c1a64604fc73a0d916fe6e383c1"
+      }
+    },
+    {
+      "id": "48e56500-d4ee-4da2-bd82-e9e384be196e",
+      "name": "日计划初稿",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 6 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "请执行每日日计划生成任务。\n\n## 数据来源（按优先级顺序查询）\n\n1. 昨日计划 - 读取 memory/YYYY-MM-DD.md\n2. 周计划 - 读取本周的周计划文档\n3. 飞书任务 - 查询截止日期在1周内的任务\n4. 飞书日历 - 查询今日行程\n5. 延续任务 - 查询日计划表中未完成的任务\n\n## 已知信息\n- App Token: BX2ybamKJaj7n1s27pWchoTsn5c\n- 日计划表: tblziYVnaXv0BUNn"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "ou_0a4d9c1a64604fc73a0d916fe6e383c1"
+      }
+    },
+    {
+      "id": "13b40f87-56f1-4989-89e3-af4c087903ca",
+      "name": "高自尊解绑计划 - 每日早间提醒",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 8 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "main",
+      "payload": {
+        "kind": "systemEvent",
+        "text": "读取 memory/2026-04-24.md 中的30天计划，根据当前日期（第几天）发送当天的默念内容和具体任务。"
+      }
+    },
+    {
+      "id": "55f85687-bd73-40ac-901c-c07fa6181e13",
+      "name": "每日体重体脂询问",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "30 8 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "请询问 Boss 今天的体重和体脂率。如果 Boss 已经主动告诉过你了，就跳过询问，直接记录。格式：体重 XX 斤，体脂率 XX%"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "ou_0a4d9c1a64604fc73a0d916fe6e383c1"
+      }
+    },
+    {
+      "id": "06517902-5fc8-4032-bf2d-3d487e2ed00c",
+      "name": "饮食询问 - 上午10点",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 10 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "请询问 Boss 早餐吃了什么。\n\n**数据源**：\n- App Token: Vz32b62HEaxiMNsGooeccohXnNb\n- Table ID: tblLjAb2JCQwrh77"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "ou_0a4d9c1a64604fc73a0d916fe6e383c1"
+      }
+    },
+    {
+      "id": "a34217fb-9fee-499d-850a-f1c5a5ce5167",
+      "name": "饮食询问 - 中午1点",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 13 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "请询问 Boss 午餐吃了什么。\n\n**数据源**：\n- App Token: Vz32b62HEaxiMNsGooeccohXnNb\n- Table ID: tblLjAb2JCQwrh77"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "ou_0a4d9c1a64604fc73a0d916fe6e383c1"
+      }
+    },
+    {
+      "id": "8d34658e-741f-49fd-8806-a67a86b327db",
+      "name": "周偏差汇总分析 + 习惯学习",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 19 * * 0",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "习惯学习，分析执行数据，优化计划策略。\n\n## 数据来源\n- App Token: BX2ybamKJaj7n1s27pWchoTsn5c\n- 执行记录表: tblOAh8XRL8fHF9V\n- 偏差分析表: tbl0n9E5jEOzSgVT"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "ou_0a4d9c1a64604fc73a0d916fe6e383c1"
+      }
+    },
+    {
+      "id": "69d31df2-1822-4ed0-a2dc-0ae3b72e1186",
+      "name": "周计划生成",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 20 * * 0",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "请执行周计划生成任务：\n\n## 已知信息\n- App Token: BX2ybamKJaj7n1s27pWchoTsn5c\n- 周计划表: tbl9eRm7tH6MPZgd\n- 知识库 Space ID: 7617028847132740801"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "ou_0a4d9c1a64604fc73a0d916fe6e383c1"
+      }
+    },
+    {
+      "id": "83a58c09-8376-4d6f-a0d4-e0eb687efe10",
+      "name": "月度计划生成",
+      "enabled": true,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 20 28 * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "请执行月度计划生成任务：\n\n## 已知信息\n- App Token: BX2ybamKJaj7n1s27pWchoTsn5c\n- 月计划表: tbl26IkjsqAsig1q\n- 知识库 Space ID: 7617028847132740801"
+      },
+      "delivery": {
+        "channel": "feishu",
+        "mode": "announce",
+        "to": "ou_0a4d9c1a64604fc73a0d916fe6e383c1"
+      }
+    },
+    {
+      "id": "11c519d5-ea90-4e4b-b388-58f68bd89f67",
+      "name": "第二大脑周报",
+      "enabled": false,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 21 * * 0",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "你的任务是整理第二大脑本周的记录，生成周报。"
+      }
+    },
+    {
+      "id": "a80697f2-48b4-43e1-9d27-40828d7f761c",
+      "name": "每日WebChat日记",
+      "enabled": false,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 23 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "你的任务是写今天的进化日记并存储到知识库。"
+      }
+    }
+  ]
+}
