@@ -1,0 +1,50 @@
+{
+  "personal-assistant": {
+    "name": "个人助理",
+    "description": "工作生活管家",
+    "platform": "miaoda",
+    "appId": "",
+    "appSecret": "",
+    "feishu": {
+      "appId": "",
+      "appSecret": ""
+    },
+    "notes": "请补充 App ID 和 App Secret"
+  },
+  "content-assistant": {
+    "name": "内容助理",
+    "description": "知识输入输出管理",
+    "platform": "miaoda",
+    "appId": "",
+    "appSecret": "",
+    "feishu": {
+      "appId": "",
+      "appSecret": ""
+    },
+    "notes": "请补充 App ID 和 App Secret"
+  },
+  "dev-assistant": {
+    "name": "开发助理",
+    "description": "工具开发维护",
+    "platform": "aliyun",
+    "appId": "",
+    "appSecret": "",
+    "feishu": {
+      "appId": "",
+      "appSecret": ""
+    },
+    "notes": "请补充 App ID 和 App Secret"
+  },
+  "growth-planner": {
+    "name": "成长规划师",
+    "description": "思考伙伴",
+    "platform": "miaoda",
+    "appId": "",
+    "appSecret": "",
+    "feishu": {
+      "appId": "",
+      "appSecret": ""
+    },
+    "notes": "请补充 App ID 和 App Secret"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "personal-assistant": {
+    "name": "个人助理",
+    "description": "工作生活管家，负责日程、饮食、计划任务、健康、复盘",
+    "cronJobs": [
+      {
+        "id": "48e56500-d4ee-4da2-bd82-e9e384be196e",
+        "name": "日计划初稿",
+        "schedule": "0 6 * * *",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "整合周计划、飞书任务、日历、延续任务"
+      },
+      {
+        "id": "13b40f87-56f1-4989-89e3-af4c087903ca",
+        "name": "早间提醒",
+        "schedule": "0 8 * * *",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "行程、任务、待办提醒"
+      },
+      {
+        "id": "55f85687-bd73-40ac-901c-c07fa6181e13",
+        "name": "体重体脂询问",
+        "schedule": "30 8 * * *",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "询问体重体脂"
+      },
+      {
+        "id": "06517902-5fc8-4032-bf2d-3d487e2ed00c",
+        "name": "饮食询问 - 早餐",
+        "schedule": "0 10 * * *",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "询问早餐"
+      },
+      {
+        "id": "a34217fb-9fee-499d-850a-f1c5a5ce5167",
+        "name": "饮食询问 - 午餐",
+        "schedule": "0 13 * * *",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "询问午餐"
+      },
+      {
+        "id": "fe07d038-3115-450a-9f10-91e956947397",
+        "name": "饮食询问 - 晚餐",
+        "schedule": "0 20 * * *",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "询问晚餐"
+      },
+      {
+        "id": "97631c79-e337-4ea9-96a8-10bbfa9bdc23",
+        "name": "每日饮食建议",
+        "schedule": "30 21 * * *",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "热量分析、饮食建议"
+      },
+      {
+        "id": "ae9999d4-01c6-4898-a10f-d7b408767513",
+        "name": "执行复盘",
+        "schedule": "0 22 * * *",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "复盘今日执行情况"
+      },
+      {
+        "id": "41ef11f2-df7a-4fa7-8b8a-2b4ff6e12661",
+        "name": "每日记忆整理",
+        "schedule": "30 23 * * *",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "更新 memory/YYYY-MM-DD.md"
+      },
+      {
+        "id": "4da45d48-b3ba-45ec-92fd-14bb0a12de44",
+        "name": "每周记忆归档",
+        "schedule": "30 23 * * 0",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "更新 MEMORY.md"
+      },
+      {
+        "id": "8d34658e-741f-49fd-8806-a67a86b327db",
+        "name": "周偏差汇总分析 + 习惯学习",
+        "schedule": "0 19 * * 0",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "分析偏差、学习习惯规律"
+      },
+      {
+        "id": "69d31df2-1822-4ed0-a2dc-0ae3b72e1186",
+        "name": "周计划生成",
+        "schedule": "0 20 * * 0",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "生成下周计划"
+      },
+      {
+        "id": "83a58c09-8376-4d6f-a0d4-e0eb687efe10",
+        "name": "月度计划生成",
+        "schedule": "0 20 28 * *",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "生成下月计划"
+      },
+      {
+        "id": "43a475e4-0c00-4c80-a391-7830d989361a",
+        "name": "飞书授权状态检查",
+        "schedule": "every 6 hours",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "检查授权状态"
+      }
+    ]
+  },
+  "content-assistant": {
+    "name": "内容助理",
+    "description": "知识输入输出管理，负责AI资讯、灵感记录、内容运营、培训课程、咨询报告",
+    "cronJobs": [
+      {
+        "id": "d0498265-d7c9-4961-86f4-0f2f722383bc",
+        "name": "AI Builders Digest",
+        "schedule": "0 6 * * *",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "AI Builder 社区动态（双语）"
+      },
+      {
+        "id": "3f505a75-2675-475a-b670-e5cd918e6499",
+        "name": "知识索引每日同步",
+        "schedule": "0 2 * * *",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "检查新增文档，补充到索引表"
+      },
+      {
+        "id": "343d0d31-d9bb-455a-9fb7-f3c31af24513",
+        "name": "每日进化日记",
+        "schedule": "0 23 * * *",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "写入飞书龙虾日记"
+      }
+    ]
+  },
+  "dev-assistant": {
+    "name": "开发助理",
+    "description": "工具开发维护，负责番茄钟、道家项目、其他小工具",
+    "cronJobs": []
+  },
+  "growth-planner": {
+    "name": "成长规划师",
+    "description": "思考伙伴，负责小黄鸭、高自尊计划、读书笔记、职业思考",
+    "cronJobs": [
+      {
+        "id": "13b40f87-56f1-4989-89e3-af4c087903ca",
+        "name": "高自尊早间提醒",
+        "schedule": "0 8 * * *",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "早间默念 + 今日任务"
+      },
+      {
+        "id": "7cac3c90-7ae0-4c3b-beb4-165bcf70f5b7",
+        "name": "高自尊晚间复盘",
+        "schedule": "0 21 * * *",
+        "timezone": "Asia/Shanghai",
+        "enabled": true,
+        "description": "晚间复盘模板"
+      }
+    ]
+  }
+}
